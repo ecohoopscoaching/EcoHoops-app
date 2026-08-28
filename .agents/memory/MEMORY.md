@@ -1,0 +1,2 @@
+- [EcoHoops API auth approach](ecohoops-auth.md) — JWT tokens via SESSION_SECRET, stored in AsyncStorage on mobile; Bearer header on all protected routes.
+- [Drizzle-zod incompatibility](drizzle-zod-compat.md) — drizzle-zod 0.8.x is incompatible with Zod v3 catalog; use raw $inferInsert/$inferSelect types instead.

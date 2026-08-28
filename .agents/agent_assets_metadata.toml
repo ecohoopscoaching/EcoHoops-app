@@ -1,0 +1,9 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "pQpCPQLd6EE8-AGzD4QGj"
+uri = "file://EcoHoops-project.zip"
+type = "unspecified"
+title = "EcoHoops project ZIP"
+description = "Source archive of the EcoHoops Expo app, API server, database schema, brand assets, and uploaded knowledge file. Dependencies and generated build output are excluded."
